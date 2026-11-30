@@ -143,6 +143,24 @@
     "guideNoteTitle": "Guide and list, not apply",
     "guideNote": "We tell you what to prepare and where to go. You apply on the official portal yourself."
   },
+  "faq": {
+    "title": "How do I…?",
+    "open": "Ask a question",
+    "close": "Close questions",
+    "label": "Ask a question about using Fundora",
+    "placeholder": "For example: how do I mark a scheme as applied?",
+    "hint": "Don't type personal details like your Aadhaar or bank number.",
+    "search": "Search",
+    "searching": "Searching…",
+    "didYouMean": "Did you mean?",
+    "noAnswer": "No answer found",
+    "noAnswerText": "Try other words, or look for the scheme on the official",
+    "nsp": "National Scholarship Portal",
+    "or": "or",
+    "browse": "browse all schemes on Fundora",
+    "unavailable": "Search isn't working right now. Please try again later.",
+    "failed": "We couldn't search just now. Check your connection and try again."
+  },
   "dashboard": {
     "eyebrow": "Home",
     "title": "Help exists. Here's yours.",

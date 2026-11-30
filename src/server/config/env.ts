@@ -21,6 +21,11 @@ const EnvSchema = z
     TEAM_INBOX: z.email(),
     GOOGLE_CLIENT_ID: z.string().optional(),
     SENTRY_DSN: z.string().optional(),
+    // Q&A guide search (POST /faq/search). Without the key the app runs; search answers 503.
+    VOYAGE_API_KEY: z.string().optional(),
+    // Lowest Atlas vectorSearchScore that counts as a match. Cosine scores are (1 + cos) / 2,
+    // so 0.5–1. Placeholder: tune with npm run eval-presets.
+    SEARCH_THRESHOLD: z.coerce.number().min(0).max(1).default(0.8),
   })
   .superRefine((env, ctx) => {
     if (env.EMAIL_PROVIDER !== 'console' && !env.EMAIL_API_KEY) {

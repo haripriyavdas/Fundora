@@ -9,6 +9,7 @@ Fundora holds income, caste category and disability data about students, so priv
 - `familyIncome`, `category`, `disability` are encrypted at rest (AES-256-GCM, per-value IV, key in `FIELD_ENCRYPTION_KEY`). Decrypted only in memory for matching or to show the student their own profile.
 - Only the student can read their profile; there are no other account types.
 - `GET /account/export` and `DELETE /account` (removes everything except anonymised reports).
+- The Q&A guide search (`POST /faq/search`) sends the typed question to Voyage AI to embed it. The text is never logged or stored, and the search box asks students not to type personal details.
 - Logs redact sensitive fields, passwords and cookies. Analytics (PostHog) gets page views and events only, never profile values, and respects Do Not Track.
 - Atlas: encryption at rest on, network access limited to Render's outbound IPs plus team IPs for dev, backups on for prod.
 
