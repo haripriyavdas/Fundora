@@ -32,6 +32,8 @@
 | `TEAM_INBOX` | ✓ | where reports and link-check emails go |
 | `GOOGLE_CLIENT_ID` | | enables Google sign-in. The browser uses it too, unless `VITE_GOOGLE_CLIENT_ID` is set. Add the site's address (and `http://localhost:3000` for dev) under **Authorized JavaScript origins** in Google Cloud Console. No client secret is used. |
 | `SENTRY_DSN` | | error tracking |
+| `VOYAGE_API_KEY` | | Voyage AI key for the Q&A guide search and `npm run seed-presets`. Without it the app runs but `POST /faq/search` answers 503 |
+| `SEARCH_THRESHOLD` | | lowest Atlas vector score (0.5–1 for cosine) that counts as a Q&A match; default `0.8`, tune with `npm run eval-presets` |
 | `VITE_USE_MOCK_DATA` | | `true` until the API is ready; `false` in prod |
 | `VITE_POSTHOG_KEY` | | analytics |
 | `MDB_MCP_CONNECTION_STRING` | dev only | MongoDB MCP server for Claude Code; `fundora_dev` user only. Keep it in your shell, not `.env` |

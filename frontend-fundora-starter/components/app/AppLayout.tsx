@@ -17,6 +17,7 @@ import { button } from '@/components/ui/button'
 import { resendVerification } from '@/features/auth/api'
 import { loadSession, logOut, useSession } from '@/features/auth/session'
 import { cn } from '@/lib/cn'
+import { FaqWidget } from './FaqWidget'
 
 const navItems: { to: string; key: string; Icon: LucideIcon }[] = [
   { to: '/dashboard', key: 'home', Icon: House },
@@ -132,7 +133,8 @@ export function AppLayout() {
 
       {!session.user.verified && <VerifyBanner email={session.user.email} />}
 
-      <main id="main" className="px-4 pt-6 pb-28 sm:px-8 sm:pt-10 lg:pb-12">
+      {/* Extra bottom space so the floating Q&A button never covers the last content */}
+      <main id="main" className="px-4 pt-6 pb-44 sm:px-8 sm:pt-10 lg:pb-28">
         <div className="mx-auto max-w-[1100px]">
           <Outlet />
         </div>
@@ -173,6 +175,8 @@ export function AppLayout() {
           ))}
         </ul>
       </nav>
+
+      <FaqWidget />
     </div>
   )
 }

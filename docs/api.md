@@ -27,6 +27,7 @@ Errors always look like `{ "error": { "code": "VALIDATION_FAILED", "message": "�
 | DELETE | `/saved/:schemeId` | student | — | 204; removes its pending notifications |
 | GET | `/notifications/settings` | student | — | `{ deadlineEmails: boolean, renewalEmails: boolean }` |
 | PATCH | `/notifications/settings` | student | same | same |
+| POST | `/faq/search` | student | `{ query: string (3–300), category? }` | `{ matched: true, best: { id, question, steps[] }, alternatives: [{ id, question, score }] }` (up to 2), or `{ matched: false, suggestions: [] }` when the best score is under `SEARCH_THRESHOLD`; 503 `SEARCH_UNAVAILABLE` if Voyage or the vector search fails |
 | POST | `/schemes/:id/report` | student | `{ field, message }` | 201; emails the team |
 | GET | `/account/export` | student | — | JSON file: user, profile, saved, notifications |
 | DELETE | `/account` | student | `{ password }` (or recent Google login) | 204; deletes user + all linked documents |

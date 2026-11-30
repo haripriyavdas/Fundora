@@ -1,0 +1,281 @@
+[
+  {
+    "id": "contact-official-portal",
+    "placeholder": true,
+    "question": "How do I contact the official portal for a scheme?",
+    "category": "portal",
+    "steps": [
+      "Open the scheme's details page.",
+      "Use the Apply button to open the official portal in a new tab.",
+      "Find the portal's helpdesk or contact page there. Fundora cannot answer questions about your application status.",
+      "Never share your portal password or OTP with anyone, including Fundora."
+    ],
+    "alternate_questions": [
+      "Who do I call about my application status?",
+      "Where is the helpline for the scholarship website?",
+      "How do I reach the people who run the scholarship portal?"
+    ]
+  },
+  {
+    "id": "find-my-applications",
+    "question": "Where do I find my applied scholarships?",
+    "category": "tracker",
+    "steps": [
+      "Click My applications in the menu.",
+      "Schemes you have saved but not applied for are under Saved.",
+      "Schemes you have applied for are in the Applied column.",
+      "Schemes needing renewal appear under Renewal due."
+    ],
+    "alternate_questions": [
+      "where are my applied scholarships",
+      "where can I see the scholarships I applied to",
+      "where is my application tracker",
+      "show my applications"
+    ]
+  },
+  {
+    "id": "save-scheme",
+    "question": "How do I save a scholarship to my list?",
+    "category": "tracker",
+    "steps": [
+      "Open Browse or the scheme's detail page.",
+      "Click Save.",
+      "The scheme appears under Your saved schemes on the dashboard and in My applications."
+    ],
+    "alternate_questions": [
+      "how to save scheme",
+      "save scholarship",
+      "add scheme to my list",
+      "bookmark a scholarship"
+    ]
+  },
+  {
+    "id": "mark-applied",
+    "question": "How do I mark a scholarship as Applied?",
+    "category": "tracker",
+    "steps": [
+      "Apply on the official portal first. Fundora never submits applications for you.",
+      "Open My applications.",
+      "Find the scheme under Saved and choose Mark as applied.",
+      "It moves to the Applied column and its deadline reminders stop."
+    ],
+    "alternate_questions": [
+      "how to mark scheme",
+      "mark as applied",
+      "I applied, how do I update it",
+      "how do I record that I applied"
+    ]
+  },
+  {
+    "id": "saved-to-apply",
+    "question": "What does Saved to apply mean?",
+    "category": "tracker",
+    "steps": [
+      "This card counts schemes you saved but have not applied for yet.",
+      "Open My applications to see them.",
+      "Apply on the official portal, then choose Mark as applied."
+    ],
+    "alternate_questions": [
+      "what is saved to apply",
+      "saved to apply meaning",
+      "how many schemes not applied yet"
+    ]
+  },
+  {
+    "id": "offline-visits",
+    "question": "What does Offline visits needed mean?",
+    "category": "documents",
+    "steps": [
+      "This card counts saved schemes whose papers must be handed in at an office or college.",
+      "Open the scheme's detail page to see the documents and the office to visit.",
+      "Take the papers to that office as the scheme says."
+    ],
+    "alternate_questions": [
+      "offline visit",
+      "what are offline schemes",
+      "which schemes need papers handed in",
+      "do I need to visit an office"
+    ]
+  },
+  {
+    "id": "closing-soon",
+    "question": "What does Closing in 14 days mean?",
+    "category": "tracker",
+    "steps": [
+      "This card counts matches whose deadline falls in the next 14 days.",
+      "Open My matches or the scheme page to see the exact last date.",
+      "Apply on the official portal before that date."
+    ],
+    "alternate_questions": [
+      "closing soon",
+      "which scholarships are closing",
+      "deadline in 14 days",
+      "upcoming deadlines"
+    ]
+  },
+  {
+    "id": "eligible-for",
+    "question": "What does Eligible for mean?",
+    "category": "matches",
+    "steps": [
+      "This card counts schemes where your profile meets every condition.",
+      "Open My matches to see them with the reasons.",
+      "Almost eligible schemes need one more detail, so check your profile."
+    ],
+    "alternate_questions": [
+      "eligible scholarships",
+      "what is eligible",
+      "which schemes am I eligible for"
+    ]
+  },
+  {
+    "id": "my-matches",
+    "question": "Where do I see schemes I qualify for?",
+    "category": "matches",
+    "steps": [
+      "Click My matches in the menu.",
+      "Schemes are grouped as Eligible, Almost eligible, or Not eligible.",
+      "Each group shows the reasons for its result."
+    ],
+    "alternate_questions": [
+      "my matches",
+      "show my eligible scholarships",
+      "which scholarships match me",
+      "where are my matches"
+    ]
+  },
+  {
+    "id": "complete-profile",
+    "question": "How do I complete my profile?",
+    "category": "profile",
+    "steps": [
+      "Click My profile in the menu, or the profile button on the dashboard.",
+      "Fill in each section.",
+      "The progress bar shows how much of your profile is complete. The more you fill in, the more schemes we can check."
+    ],
+    "alternate_questions": [
+      "how to fill profile",
+      "edit my profile",
+      "why is my profile not 100 percent",
+      "profile percent complete"
+    ]
+  },
+  {
+    "id": "search-schemes",
+    "question": "How do I search for scholarships?",
+    "category": "browse",
+    "steps": [
+      "Click Browse in the menu.",
+      "Search or filter the list.",
+      "Open a scheme to see its details, documents, procedure and official link.",
+      "Save any scheme you want to track."
+    ],
+    "alternate_questions": [
+      "find scholarships",
+      "search schemes",
+      "browse schemes",
+      "where to search scholarships"
+    ]
+  },
+  {
+    "id": "scheme-details",
+    "question": "What information does a scheme page show?",
+    "category": "browse",
+    "steps": [
+      "Open any scheme from Browse or My matches.",
+      "The page shows the details, documents required, and the procedure to follow.",
+      "It also says whether offline submission is needed and links to the official portal."
+    ],
+    "alternate_questions": [
+      "scheme details",
+      "what does a scheme page show",
+      "how to apply procedure",
+      "official link for scheme"
+    ]
+  },
+  {
+    "id": "documents-needed",
+    "question": "Which documents do I need for a scheme?",
+    "category": "documents",
+    "steps": [
+      "Open the scheme's detail page.",
+      "Check the Documents required section.",
+      "Keep digital copies ready for the online portal, and paper copies if the scheme needs offline submission."
+    ],
+    "alternate_questions": [
+      "documents for scholarship",
+      "what papers do I need",
+      "list of documents for a scheme",
+      "what should I keep ready before applying"
+    ]
+  },
+  {
+    "id": "renewal-due",
+    "question": "What is Renewal due?",
+    "category": "tracker",
+    "steps": [
+      "Renewal due is the third stage of the application tracker.",
+      "Check the scheme's official portal for its renewal dates.",
+      "Renew on the official portal."
+    ],
+    "alternate_questions": [
+      "renewal",
+      "scholarship renewal",
+      "how to renew scholarship",
+      "renew my scheme"
+    ]
+  },
+  {
+    "id": "will-fundora-apply",
+    "question": "Will Fundora apply for me?",
+    "category": "general",
+    "steps": [
+      "No. Fundora only shows what to prepare and where to go.",
+      "Apply yourself on the official portal.",
+      "Then mark the scheme as applied in My applications."
+    ],
+    "alternate_questions": [
+      "does fundora submit applications",
+      "can fundora apply for me",
+      "does fundora fill forms",
+      "do you apply on my behalf"
+    ]
+  },
+  {
+    "id": "forgot-password",
+    "question": "I forgot my password, what do I do?",
+    "category": "account",
+    "steps": [
+      "On the login page, choose Forgot password.",
+      "Enter your email address.",
+      "Open the reset link sent to your inbox and set a new password."
+    ],
+    "alternate_questions": [
+      "reset password",
+      "forgot password",
+      "change my password",
+      "cannot log in"
+    ]
+  },
+  {
+    "id": "google-signin",
+    "question": "How do I sign in with Google?",
+    "category": "account",
+    "steps": [
+      "On the login page, click Sign in with Google.",
+      "Choose your Google account.",
+      "Fundora only accepts Google accounts whose email Google has verified. If you see an error about this, verify your email with Google, or sign up with your email instead."
+    ],
+    "alternate_questions": ["login with google", "google sign in", "sign in with my gmail"]
+  },
+  {
+    "id": "logout",
+    "question": "How do I log out?",
+    "category": "account",
+    "steps": [
+      "Find Log out: at the bottom of the left sidebar on a computer, or at the top right on a phone.",
+      "Click Log out."
+    ],
+    "alternate_questions": ["sign out", "logout", "how to exit my account"]
+  }
+]

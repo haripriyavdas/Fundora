@@ -74,6 +74,9 @@ Index: `{ userId: 1, schemeId: 1 }` unique. API path is `/saved`.
 
 Created by `POST /saved` and by the daily job (`services/reminders.ts`); `DELETE /saved/:schemeId` removes unsent ones. A reminder is never emailed twice: the job sets `sentAt` before sending.
 
+### faq_presets (Q&A guide)
+Written only by `npm run seed-presets` from `data/presets.json`. One document per phrasing (each preset's question and each alternate question): `presetId`, `text` (the phrasing), `question`, `category`, `steps[]`, `alternate_questions[]`, `embedding` (1024 numbers from Voyage `voyage-4`, `input_type: "document"`; `select: false`), `embedHash` (re-embed when question or alternates change), `contentHash`, `updated_at`. Index `{ presetId: 1, text: 1 }` unique. Atlas Vector Search index `faq_vector_index`: `embedding` (1024 dims, cosine) plus a `category` filter field, created by the seed. Search keeps the best score per `presetId`.
+
 ### reports
 `schemeId`, `userId`, `field`, `message`, `status` (`open` \| `fixed` \| `rejected`), `createdAt`. Index `{ status: 1 }`. The team reviews these in Atlas (or through the MCP server) and fixes the scheme file by PR.
 

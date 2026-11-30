@@ -4,6 +4,7 @@ import type { RateLimits } from '../middleware/rateLimit.js'
 import { createRateLimiters } from '../middleware/rateLimit.js'
 import { requireJson } from '../middleware/requireJson.js'
 import { authRouter } from './auth.js'
+import { faqRouter } from './faq.js'
 import { healthRouter } from './health.js'
 import { meRouter } from './me.js'
 import { notificationsRouter } from './notifications.js'
@@ -26,6 +27,7 @@ export function createApiRouter(rateLimits?: RateLimits) {
   api.use('/schemes', schemesRouter)
   api.use('/saved', savedRouter)
   api.use('/notifications', notificationsRouter)
+  api.use('/faq', faqRouter)
 
   // Unknown API paths get a JSON 404 instead of the React app
   api.use((_req, _res) => {

@@ -55,6 +55,8 @@ npm run validate-schemes    # check every file in data/schemes (or: -- <file> â€
 npm run check-scheme -- data/schemes/central/<id>.json   # Phase 4
 npm run seed                # upsert data/schemes into MongoDB (-- --dry-run to preview)
 npm run import-sheet -- <file.csv> [--force]
+npm run seed-presets        # embed data/presets.json with Voyage, upsert faq_presets (-- --dry-run to preview)
+npm run eval-presets        # Q&A search top-1 accuracy against the seeded presets
 ```
 
 Update this section when scripts change.
